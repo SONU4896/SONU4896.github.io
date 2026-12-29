@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sonu U portfolio</title>
+<meta name="claude:search" content="Portfolio page of Sonu U, a B.Tech AI and Data Science student. Lists projects with GitHub links, skills, education and achievements in a single clean page.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;600&family=JetBrains+Mono&display=swap">
+<style>
+/* single column; projects as a ruled list */
+:root{--bg:#f4f7f8;--fg:#14232b;--mute:#52656e;--line:#cbd8dd;--accent:#0b6e75}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f191e;--fg:#e5eef1;--mute:#9db1ba;--line:#2a3c45;--accent:#5cc9cf;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f191e;--fg:#e5eef1;--mute:#9db1ba;--line:#2a3c45;--accent:#5cc9cf;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 Inter,system-ui,sans-serif}
+main{max-width:720px;margin:0 auto;padding-block:48px;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:"Space Grotesk",system-ui,sans-serif;line-height:1.2;margin:0}
+h1{font-size:clamp(2.6rem,10vw,4rem);letter-spacing:-.02em}
+h2{font-size:1.35rem;color:var(--accent);margin-bottom:8px}
+h3{font-size:1.1rem}
+p{margin:6px 0}
+section{margin-top:44px}
+a{color:var(--accent);font-weight:600}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.lead{font-size:1.15rem;max-width:56ch}
+.mute{color:var(--mute)}
+article{border-top:1px solid var(--line);padding-block:18px}
+.tags{font:.82rem "JetBrains Mono",ui-monospace,monospace;color:var(--mute)}
+dl{display:flex;flex-wrap:wrap;gap:12px 32px;margin:12px 0;font-variant-numeric:tabular-nums}
+dt{font-size:.82rem;color:var(--mute)}
+dd{margin:0;font:700 1.5rem "Space Grotesk",system-ui,sans-serif}
+ul{margin:6px 0;padding-left:20px}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Sonu U</h1>
+<p class="lead">Third-year B.Tech student in Artificial Intelligence and Data Science, working in Python, data analysis and machine learning. Data analyst intern at Emglitz Technologies.</p>
+<p class="mute">Tiruppur, India · usonu069@gmail.com</p>
+<p><a href="https://github.com/SONU4896">GitHub</a> · <a href="https://www.linkedin.com/in/sonu-u-a990aa43a">LinkedIn</a></p>
+</header>
+
+<section>
+<h2>Experience</h2>
+<p><strong>Data analyst intern</strong><br>Emglitz Technologies</p>
+<p><strong>Web development intern</strong><br>Apin Technology<br><span class="tags">HTML · CSS</span></p>
+</section>
+
+<section>
+<h2>Projects</h2>
+<article>
+<h3>SMS spam classifier</h3>
+<p>Sorts text messages into spam and not spam using TF-IDF features and a Naive Bayes model.</p>
+<p class="tags">Python · scikit-learn · TF-IDF · Naive Bayes</p>
+<dl>
+<div><dt>Accuracy</dt><dd>98%</dd></div>
+<div><dt>Spam precision</dt><dd>99%</dd></div>
+<div><dt>Spam recall</dt><dd>88%</dd></div>
+</dl>
+<p class="mute">Tested on 1,115 messages from the UCI SMS Spam Collection.</p>
+<p><a href="https://github.com/SONU4896/spam-classifier">View code</a></p>
+</article>
+<article>
+<h3>Student marks analyzer</h3>
+<p>Reads a CSV of Maths, Python and DBMS marks, calculates totals and averages, ranks students by total and identifies the top performer.</p>
+<p class="tags">Python · Pandas · NumPy · CSV</p>
+<p><a href="https://github.com/SONU4896/Students_marks_analyzer">View code</a></p>
+</article>
+<article>
+<h3>Piezoelectric footstep generator</h3>
+<p>Proposed and co-built a shoe-mounted energy harvester for a college competition. It converts footsteps into power for phone charging.</p>
+<p class="tags">IoT · Piezoelectric sensors</p>
+</article>
+</section>
+
+<section>
+<h2>Skills</h2>
+<p><strong>Languages:</strong> Python, Java, HTML, CSS, SQL</p>
+<p><strong>Libraries:</strong> Pandas, NumPy, Matplotlib, scikit-learn</p>
+<p><strong>Spoken:</strong> Tamil, English</p>
+</section>
+
+<section>
+<h2>Education</h2>
+<p><strong>B.Tech, Artificial Intelligence and Data Science</strong> (2024–2028, expected)<br>V.S.B. College of Engineering Technical Campus, Coimbatore<br>CGPA: 7.5</p>
+<p><strong>School</strong><br>The Frontline Academy Matriculation School<br>Class 12 (Basic Mechanical Engineering): 88.5% · Class 10: 71%</p>
+</section>
+
+<section>
+<h2>Achievements and activities</h2>
+<p class="mute">Team and group records, all set in Class 12.</p>
+<p><strong>Elite World Records</strong></p>
+<ul>
+<li>Most participants making seed balls</li>
+</ul>
+<p><strong>Asian Records Academy</strong></p>
+<ul>
+<li>Highest number of participants performing a sports drill</li>
+<li>Highest number of participants making origami models</li>
+</ul>
+<p><strong>Tamilan Book of Records</strong></p>
+<ul>
+<li>Highest number of participants performing a sports drill</li>
+<li>Largest kirigami mosaic by a team</li>
+<li>Greatest number of participants making kirigami models</li>
+</ul>
+<p><strong>Indian Records Academy</strong></p>
+<ul>
+<li>Largest origami by a team</li>
+<li>Longest book review marathon by a team: 51 hours 41 minutes 6 seconds</li>
+<li>Maximum participants presenting a book review of literature simultaneously</li>
+</ul>
+<p><strong>Activities</strong></p>
+<ul>
+<li>Participated in multiple hackathons</li>
+<li>Completed Kaggle courses: Pandas and Intro to Machine Learning</li>
+</ul>
+</section>
+</main>
+</body>
+</html>
